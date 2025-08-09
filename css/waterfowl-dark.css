@@ -1,0 +1,70 @@
+/* =========================================================
+   Waterfowl Dark Theme – overrides only
+   Changes:
+   - Dark background + high-contrast text
+   - New font stack
+   - Header/nav restyle + button shape
+   - Cards: darker surfaces, brighter accents
+   - Layout tweak: nav below title on desktop
+   ========================================================= */
+
+:root{
+  --bg:#0f172a;
+  --text:#e2e8f0;
+  --teal:#0b7285;
+  --mint:#2dd4bf;
+  --mint-hover:#22b3a6;
+  --card:#0b1220;
+  --border:#1f2937;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* header/nav */
+header { background:#0b3a42; }
+header h1 { letter-spacing: .5px; }
+
+nav { order: 3; width: 100%; justify-content: center; }
+nav button {
+  background: transparent;
+  border: 1px solid var(--mint);
+  color: var(--mint);
+  border-radius: 999px;
+  padding: .45rem 1rem;
+}
+nav button:hover,
+nav button.active {
+  background: var(--mint);
+  color: #002b36;
+}
+
+/* cards/sections */
+section { background: var(--card); border-color: var(--border); }
+figure img { box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+
+.species-card { background:#0b1220; border-color:#0e182a; }
+.species-card h3 { color: var(--mint); }
+
+/* conservation title bar */
+.section-title::after {
+  background: linear-gradient(90deg, #06b6d4, #0891b2);
+}
+
+/* Dark theme quick-links fix */
+.quick-links article {
+  background: #1e293b; /* dark slate background */
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.quick-links h3 {
+  color: var(--mint);
+}
+
+.quick-links p {
+  color: var(--text);
+}
